@@ -1,6 +1,6 @@
 cask "app-monitor@beta" do
-  version "1.2.0,4"
-  sha256 "d5f49b7f16c51f9ffb4f62f0fa95efbde91b6268e25f986b93a7be55fd471df9"
+  version "1.2.0,5"
+  sha256 "e8acfd6124d5a02ed9f118fdf60b14fd18769f06c9febce5c29a41fe2eee676f"
 
   url "https://github.com/jcranokc/app-monitor/releases/download/v#{version.csv.first}-beta.#{version.csv.second}/App-Monitor-Beta.dmg"
   name "App Monitor Beta"
